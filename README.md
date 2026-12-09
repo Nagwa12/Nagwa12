@@ -1,5 +1,5 @@
 
-![Nagwa Mohammed - Data Analyst, Business Intelligence, Civil Engineer](banner.png)
+![Nagwa Mohammed - Data Analyst, Business Intelligence, Civil Engineer](banner_v3.png)
 
 <div align="center">
 
