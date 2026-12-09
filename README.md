@@ -1,10 +1,8 @@
+
+![Nagwa Mohammed - Data Analyst, Business Intelligence, Civil Engineer](banner.png)
+
 <div align="center">
 
-# Hi, I'm Nagwa Mohammed 👋
-
-### Data Analyst | Business Intelligence |Civil Engineer | Turning Data into Business Insights
-
-I transform raw data into clear insights that help businesses understand performance, identify opportunities, and make better decisions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nagwa12)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nagwa-mohamed-344150253/)
@@ -105,7 +103,7 @@ I believe good data analysis is more than creating charts. A useful analytical p
 I'm open to opportunities, collaboration, and projects related to **Data Analytics and Business Intelligence**.
 
 - **LinkedIn:** (https://www.linkedin.com/in/nagwa-mohamed-344150253/)
-- **Email:** Eng.nagwa1234@gmail.com , Eng.nagwa12345@Outlook.com
+- **Email:** Eng.nagwa1234@gmail.com 
 - **GitHub:** (https://github.com/Nagwa12)
 
 ---
